@@ -592,6 +592,7 @@ auproject.xyz
 ausibedu.org
 auth.bitdefenderupdate.com
 authenticate-gemini.com
+auth-officecareers.com
 authorize-gmail.com
 auto.c3pool.org
 autodesk.pm
@@ -1270,6 +1271,8 @@ colsecurities.net
 com-2fa.help
 com-2fa.support
 com-3845.support
+com-access-sharepoint.app
+com-access-sharepoint.com
 com-connect.help
 com-fraud.support
 com-help.support
@@ -1852,8 +1855,15 @@ getyourapi.site
 gf79.org
 gfjwos.com
 gf-limited.com
+gfmzrsj.icu
 gghapp.com
+ggheshzr.icu
 gghqqapp.com
+ggioawk.icu
+ggkjisle.icu
+ggoadlp.icu
+ggoawls.icu
+ggolshhk.icu
 ggy.54.com
 ghfcaps.com
 ghhfrs.com
@@ -1868,6 +1878,7 @@ gjrapp.com
 gjrcapp.com
 glatrcisfx.ru
 glctapp.com
+gle-access-eventregister.icu
 glmeet2024.com
 globalprojectvpn.com
 globalprotect.securedownload.today
@@ -2748,6 +2759,7 @@ mofaiq.com
 mohbskyjlaztloar.dq
 moittpk.net
 moittpk.org
+moleskine.mom
 momentfps.run
 mom.vip79037.mom
 mongolianshipregistrar.com
@@ -3037,6 +3049,7 @@ octopus-customerservice.com
 oculus-app.com
 odaysaccountant.com
 od.lk
+offcevent-auth.com
 officebuild.4irc.com
 officebusinessaccount.eastus.cloudapp.azure.com
 office-drive.live
@@ -3248,6 +3261,7 @@ projectcalipso.com
 projectmanagerskills.com
 project.systemgoods.me
 projektpamiec.pl
+promiseroastco.mom
 prompt-coinbase.com
 proreceive.com
 pro.riccardomalisano.com
@@ -3429,6 +3443,9 @@ rpgmagglader.com
 r.sifraco.com
 rslimess.xyz
 r.smatome.top
+rspvsigninapp.icu
+rsvpconnect-events.com
+rsvpevents-connect.com
 rtc.gbfefw.com
 rtcpx.pro
 rtl.gbfefw.com
@@ -3550,6 +3567,7 @@ sg-pr2024.shop
 shadow-mods.net
 shang.mizuho
 shareboxs.net
+sharefilepoint.com
 sharjahconnect.online
 shatterbreathepsw.shop
 shdhgwlj.cn
@@ -3568,6 +3586,7 @@ shetoldmeshewas13.libre
 shetoldmeshewas13.oss
 shetoldmeshewas13.parody
 shetoldmeshewas13.pirate
+shifts.icu
 shiguangpu.com
 shipping-policy.info
 shipum.canadasystems.net
@@ -3889,6 +3908,7 @@ tngroup.co.jp
 tni-mil.com
 t.nxw.so
 todaysaccountant.com
+toidcvsaw.us.cc
 tokens-coinbase.com
 tolerateilusidjukl.shop
 tony1303sock.top
@@ -3992,6 +4012,7 @@ ukr.net
 ukweb.online
 ukweb.vip
 ulindator.xyz
+ulitllu.icu
 ultimamaxfx.com
 ultimategame.xyz
 ultimateplay.xyz
@@ -4054,6 +4075,7 @@ us11.org
 us12web.us
 us18web-zoom.us
 us5.co
+us968web-zoom.us
 us99.org
 usd405.com
 userfeedsync.com
@@ -4156,6 +4178,7 @@ wassonite.com
 watoolkit.com
 ways-sms-pmc-shareholders.trycloudflare.com
 wba0s.produtoeletro.my.id
+wbdssologin.app
 w.btforexm.com
 wcgcommodity.com
 wcgtransaction.com
@@ -4294,7 +4317,9 @@ wopiyu.shop
 word.emldn.com
 workable.uk.com
 workday.pm
+workforibm.com
 working-rightful-promotion.glitch.me
+work-meta.com
 works-clubs-attendance-vi.trycloudflare.co
 works-clubs-attendance-vi.trycloudflare.com
 worldcozy.com
